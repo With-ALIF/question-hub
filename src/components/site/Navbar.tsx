@@ -184,7 +184,7 @@ export function Navbar({
             className="flex shrink-0 items-center"
             aria-label={tr("QuestionBank home", "QuestionBank হোম")}
           >
-            <BrandLogo className="h-8 w-auto sm:h-10" priority />
+            <BrandLogo className="h-10 w-auto sm:h-12" priority />
           </Link>
 
           <div className="hidden items-center gap-0.5 md:flex xl:gap-1">
