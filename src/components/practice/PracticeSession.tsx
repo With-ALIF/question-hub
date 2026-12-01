@@ -532,7 +532,7 @@ export function PracticeSession({
                   </span>
                   <div className="flex items-center gap-1.5">
                     {selected !== null && (
-                      <span className="font-medium text-primary">
+                      <span className="font-medium text-primary-strong">
                         {tr("Answered", "উত্তর দেওয়া")}
                       </span>
                     )}
@@ -608,7 +608,7 @@ export function PracticeSession({
                 className={cn(
                   "mx-auto flex size-12 items-center justify-center rounded-xl",
                   confirmKind === "submit"
-                    ? "bg-primary/10 text-primary"
+                    ? "bg-primary/10 text-primary-strong"
                     : "bg-destructive/10 text-destructive",
                 )}
               >

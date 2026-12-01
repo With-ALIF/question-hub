@@ -200,7 +200,7 @@ export function ExamPaperBuilderView({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-border">
         <div>
           <div className="flex items-center gap-2.5">
-            <span className="flex size-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
+            <span className="flex size-9 items-center justify-center rounded-xl bg-primary/10 text-primary-strong">
               <FileText className="size-5" />
             </span>
             <h1 className="text-xl sm:text-2xl font-bold font-display text-foreground">
@@ -272,7 +272,7 @@ export function ExamPaperBuilderView({
               size="sm"
               variant="outline"
               onClick={handleImportSaved}
-              className="h-8 gap-1.5 text-xs text-primary border-primary/20 hover:bg-primary/10 cursor-pointer"
+              className="h-8 gap-1.5 text-xs text-primary-strong border-primary/20 hover:bg-primary/10 cursor-pointer"
             >
               <Bookmark className="size-3.5" />
               <span>
@@ -298,7 +298,7 @@ export function ExamPaperBuilderView({
                 </>
               ) : (
                 <>
-                  <CheckSquare className="size-3.5 text-primary" />
+                  <CheckSquare className="size-3.5 text-primary-strong" />
                   <span>
                     {tr(
                       `Select all on this page (${num(questions.length)})`,
@@ -363,10 +363,10 @@ export function ExamPaperBuilderView({
                       <button
                         type="button"
                         onClick={() => handleToggleQuestion(q)}
-                        className="flex items-center gap-2 text-xs font-semibold cursor-pointer text-foreground hover:text-primary transition-colors"
+                        className="flex items-center gap-2 text-xs font-semibold cursor-pointer text-foreground hover:text-primary-strong transition-colors"
                       >
                         {selected ? (
-                          <CheckCircle2 className="size-4 text-primary fill-primary/20" />
+                          <CheckCircle2 className="size-4 text-primary-strong fill-primary/20" />
                         ) : (
                           <Square className="size-4 text-muted-foreground" />
                         )}
@@ -434,7 +434,7 @@ export function ExamPaperBuilderView({
         <div className="space-y-4">
           {selectedQuestions.length === 0 ? (
             <div className="flex flex-col items-center justify-center p-12 rounded-2xl border border-dashed border-border bg-card text-center">
-              <div className="flex size-12 items-center justify-center rounded-full bg-primary/10 text-primary mb-3">
+              <div className="flex size-12 items-center justify-center rounded-full bg-primary/10 text-primary-strong mb-3">
                 <FileText className="size-6" />
               </div>
               <h3 className="text-sm font-semibold text-foreground">

@@ -13,7 +13,7 @@ export function HomeClosingCta() {
   return (
     <section
       aria-labelledby="closing-cta-heading"
-      className="relative isolate overflow-hidden bg-[#0b4a49] py-16 text-white sm:py-20 lg:py-24"
+      className="relative isolate overflow-hidden bg-[#0b2e1d] py-16 text-white sm:py-20 lg:py-24"
     >
       <Image
         src="/images/features/exam-papers.jpg"
@@ -24,7 +24,7 @@ export function HomeClosingCta() {
         aria-hidden="true"
       />
       <div
-        className="absolute inset-0 bg-linear-to-br from-[#0b4a49]/95 via-[#0b4a49]/90 to-[#0d5c58]/80"
+        className="absolute inset-0 bg-linear-to-br from-[#0b2e1d]/95 via-[#0b2e1d]/90 to-[#145c3a]/80"
         aria-hidden="true"
       />
       <div
@@ -70,7 +70,7 @@ export function HomeClosingCta() {
           <Button
             asChild
             size="lg"
-            className="h-11 gap-2 rounded-xl bg-white px-6 text-sm font-semibold text-primary shadow-lg shadow-black/10 hover:bg-white/90"
+            className="h-11 gap-2 rounded-xl bg-white px-6 text-sm font-semibold text-primary-strong shadow-lg shadow-black/10 hover:bg-white/90"
           >
             <Link href="/register">
               {tr("Get started free", "বিনামূল্যে শুরু করুন")}

@@ -173,7 +173,7 @@ export function PracticeSetupCard({
         <CardContent className="p-0">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border bg-gradient-to-r from-primary/12 via-primary/5 to-transparent px-3 py-2.5 sm:px-4">
             <div className="flex min-w-0 items-center gap-2">
-              <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-primary/15 text-primary">
+              <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-primary/15 text-primary-strong">
                 <Target className="size-4" aria-hidden="true" />
               </span>
               <div className="min-w-0">
@@ -183,7 +183,7 @@ export function PracticeSetupCard({
                 <div className="mt-1 flex flex-wrap items-center gap-1">
                   <Badge
                     variant="outline"
-                    className="border-primary/30 bg-primary/10 px-1.5 py-0 text-[10px] text-primary"
+                    className="border-primary/30 bg-primary/10 px-1.5 py-0 text-[10px] text-primary-strong"
                   >
                     {subjectLabel}
                   </Badge>
@@ -351,7 +351,7 @@ export function PracticeSetupCard({
                       handleFilterChange("no_explanation", event.target.checked ? "true" : "")
                     }
                     disabled={isPending}
-                    className="size-3.5 rounded border-input text-primary focus:ring-1 focus:ring-ring"
+                    className="size-3.5 rounded border-input text-primary-strong focus:ring-1 focus:ring-ring"
                   />
                   <span className="text-xs">{tr("No Explanation", "ব্যাখ্যা নেই")}</span>
                 </label>
@@ -370,7 +370,7 @@ export function PracticeSetupCard({
                       handleFilterChange("has_explanation", event.target.checked ? "true" : "")
                     }
                     disabled={isPending}
-                    className="size-3.5 rounded border-input text-primary focus:ring-1 focus:ring-ring"
+                    className="size-3.5 rounded border-input text-primary-strong focus:ring-1 focus:ring-ring"
                   />
                   <span className="text-xs">{tr("Has Explanation", "ব্যাখ্যা আছে")}</span>
                 </label>

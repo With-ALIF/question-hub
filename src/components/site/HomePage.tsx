@@ -179,7 +179,7 @@ export function HomePage({
                 className="group flex flex-col items-center px-2 py-5 text-center sm:px-6 sm:py-6"
               >
                 <span className="flex max-w-full items-center gap-1.5 text-[9px] font-semibold uppercase tracking-[0.08em] text-muted-foreground transition-colors group-hover:text-foreground sm:text-[11px] sm:tracking-[0.16em]">
-                  <Icon className="size-3 shrink-0 text-primary sm:size-3.5" aria-hidden="true" />
+                  <Icon className="size-3 shrink-0 text-primary-strong sm:size-3.5" aria-hidden="true" />
                   <span className="truncate">{label}</span>
                 </span>
                 <p className="mt-2 font-display text-xl font-bold leading-none tracking-tight text-foreground tabular-nums sm:mt-3 sm:text-4xl lg:text-[2.75rem]">
@@ -204,7 +204,7 @@ export function HomePage({
               <div>
                 <div className="flex items-center gap-3">
                   <span className="h-px w-8 bg-primary/70" aria-hidden="true" />
-                  <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-primary">
+                  <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-primary-strong">
                     {tr("Inside QuestionBank", "QuestionBank-এর ভেতরে")}
                   </span>
                 </div>
@@ -212,7 +212,7 @@ export function HomePage({
                   id="features-heading"
                   className="mt-4 max-w-3xl font-display text-[2rem] font-semibold leading-[1.12] tracking-tight text-foreground sm:text-4xl lg:text-[3.4rem]"
                 >
-                  <span className="text-primary">{tr("QuestionBank", "QuestionBank-এ")}</span>{" "}
+                  <span className="text-primary-strong">{tr("QuestionBank", "QuestionBank-এ")}</span>{" "}
                   {tr(
                     "gives students everything they need.",
                     "শিক্ষার্থীরা যা\u00A0যা পাচ্ছে, সব একসাথে।",
@@ -249,7 +249,7 @@ export function HomePage({
                     aria-hidden="true"
                   />
                 </div>
-                <h3 className="mt-3 font-display text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary sm:mt-4 sm:text-xl">
+                <h3 className="mt-3 font-display text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary-strong sm:mt-4 sm:text-xl">
                   {feature.title}
                 </h3>
                 <p className="mt-1 text-xs leading-relaxed text-muted-foreground sm:mt-1.5 sm:text-sm">

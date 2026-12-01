@@ -156,7 +156,7 @@ export function FilterMultiSelect({
               {selectedValues.length > 1 && (
                 <Badge
                   variant="secondary"
-                  className="h-5 px-1.5 text-[11px] font-bold rounded bg-primary/10 text-primary border-primary/20 shrink-0"
+                  className="h-5 px-1.5 text-[11px] font-bold rounded bg-primary/10 text-primary-strong border-primary/20 shrink-0"
                 >
                   {num(selectedValues.length)}
                 </Badge>
@@ -212,7 +212,7 @@ export function FilterMultiSelect({
               <button
                 type="button"
                 onClick={handleSelectAllVisible}
-                className="text-primary hover:underline font-medium text-[11px] cursor-pointer"
+                className="text-primary-strong hover:underline font-medium text-[11px] cursor-pointer"
               >
                 {tr("Select all visible", "দৃশ্যমান সব সিলেক্ট")}
               </button>
@@ -243,7 +243,7 @@ export function FilterMultiSelect({
                     className={cn(
                       "flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-lg text-xs cursor-pointer transition-colors select-none",
                       isChecked
-                        ? "bg-primary/10 text-primary font-medium"
+                        ? "bg-primary/10 text-primary-strong font-medium"
                         : "hover:bg-muted text-foreground"
                     )}
                   >

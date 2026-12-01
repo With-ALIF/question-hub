@@ -79,7 +79,7 @@ export function StorageSubjectCard({
               {tr("Locked", "লক")}
             </span>
           ) : highlighted ? (
-            <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-primary/10 px-1.5 py-0.5 text-[10px] font-semibold text-primary sm:px-2">
+            <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-primary/10 px-1.5 py-0.5 text-[10px] font-semibold text-primary-strong sm:px-2">
               <Sparkles className="size-3" aria-hidden="true" />
               {tr("Unlocked", "আনলকড")}
             </span>
@@ -114,8 +114,8 @@ export function StorageSubjectCard({
                 className={cn(
                   "inline-flex min-h-8 items-center rounded-lg border px-2 py-1 text-[11px] font-medium transition-colors sm:text-xs",
                   highlighted
-                    ? "border-primary/25 bg-primary/5 text-primary hover:border-primary/50 hover:bg-primary/10"
-                    : "border-border bg-secondary/50 text-foreground hover:border-primary/40 hover:bg-primary/5 hover:text-primary",
+                    ? "border-primary/25 bg-primary/5 text-primary-strong hover:border-primary/50 hover:bg-primary/10"
+                    : "border-border bg-secondary/50 text-foreground hover:border-primary/40 hover:bg-primary/5 hover:text-primary-strong",
                 )}
               >
                 {paper.shortName}
@@ -132,7 +132,7 @@ export function StorageSubjectCard({
             "inline-flex items-center gap-1.5 text-xs font-semibold transition-colors sm:text-sm",
             locked
               ? "text-muted-foreground hover:text-foreground"
-              : "text-primary hover:text-primary/80",
+              : "text-primary-strong hover:text-primary-strong/80",
           )}
         >
           {locked

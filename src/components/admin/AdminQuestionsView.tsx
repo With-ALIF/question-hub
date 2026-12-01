@@ -256,7 +256,7 @@ export function AdminQuestionsView({
                 <h1 className="font-display text-xl font-bold tracking-tight text-foreground sm:text-2xl">
                   প্রশ্নব্যাংক পরিচালনা
                 </h1>
-                <Badge variant="outline" className="hidden sm:inline-flex bg-primary/10 text-primary border-primary/20">
+                <Badge variant="outline" className="hidden sm:inline-flex bg-primary/10 text-primary-strong border-primary/20">
                   {adjustedTotal.toLocaleString()} টি প্রশ্ন
                 </Badge>
               </div>
@@ -533,7 +533,7 @@ export function AdminQuestionsView({
                     "flex size-7 shrink-0 items-center justify-center rounded-xl font-bold text-xs",
                     hasRepeatsInView
                       ? "bg-amber-500/30 text-amber-800 dark:text-amber-200"
-                      : "bg-primary/20 text-primary"
+                      : "bg-primary/20 text-primary-strong"
                   )}
                 >
                   {displayQuestions.length}
@@ -570,7 +570,7 @@ export function AdminQuestionsView({
 
           {/* Search in progress indicator */}
           {isPending && (
-            <div className="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary/10 border border-primary/20 text-xs text-primary font-medium animate-pulse">
+            <div className="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary/10 border border-primary/20 text-xs text-primary-strong font-medium animate-pulse">
               <Loader2 className="size-4 animate-spin" />
               <span>প্রশ্ন ডাটাবেজে সার্চ হচ্ছে, অনুগ্রহ করে অপেক্ষা করুন...</span>
             </div>

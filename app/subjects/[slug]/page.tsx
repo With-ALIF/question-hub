@@ -145,7 +145,7 @@ export default async function SubjectDetailPage({
           {accessible && (
             <Link
               href={`/questions?subject=${slug}&chapter=${encodeURIComponent(chapter.code)}`}
-              className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-primary hover:underline sm:text-sm"
+              className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-primary-strong hover:underline sm:text-sm"
             >
               {tr("Practise this chapter", "এই অধ্যায় অনুশীলন করুন")}
               <ArrowRight className="size-3.5" aria-hidden="true" />
@@ -163,7 +163,7 @@ export default async function SubjectDetailPage({
         <section className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-12">
           <Link
             href="/subjects"
-            className="inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-primary"
+            className="inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-primary-strong"
           >
             <ArrowLeft className="size-4" aria-hidden="true" />
             {tr("All subjects", "সকল বিষয়")}
@@ -209,7 +209,7 @@ export default async function SubjectDetailPage({
             <Card className="mt-6 border-primary/30 bg-primary/5">
               <CardContent className="flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:justify-between sm:p-5">
                 <div className="flex items-start gap-3">
-                  <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                  <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary-strong">
                     <Lock className="size-5" aria-hidden="true" />
                   </span>
                   <div>
@@ -260,7 +260,7 @@ export default async function SubjectDetailPage({
                     "inline-flex min-h-9 shrink-0 items-center rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors sm:text-sm",
                     paper.code === activePaper?.code
                       ? "border-primary bg-primary text-primary-foreground"
-                      : "border-border bg-card text-muted-foreground hover:border-primary/40 hover:text-primary",
+                      : "border-border bg-card text-muted-foreground hover:border-primary/40 hover:text-primary-strong",
                   )}
                 >
                   {paper.name}
@@ -306,7 +306,7 @@ export default async function SubjectDetailPage({
                     ))}
                   </ul>
                   <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-background/75 p-5 text-center backdrop-blur-[1px]">
-                    <span className="flex size-11 items-center justify-center rounded-full bg-primary/10 text-primary">
+                    <span className="flex size-11 items-center justify-center rounded-full bg-primary/10 text-primary-strong">
                       <Lock className="size-5" aria-hidden="true" />
                     </span>
                     <p className="text-sm font-semibold text-foreground">

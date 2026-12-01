@@ -3,8 +3,9 @@
 import { useActionState, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ArrowLeft, ShieldCheck, Eye, EyeOff } from "lucide-react";
+import { ArrowLeft, Eye, EyeOff } from "lucide-react";
 
+import { BrandLogo } from "@/components/site/BrandLogo";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -44,15 +45,13 @@ export function AdminLoginForm() {
 
           <Link
             href="/"
-            className="text-xs text-muted-foreground transition-colors hover:text-primary"
+            className="text-xs text-muted-foreground transition-colors hover:text-primary-strong"
           >
             হোম পেজ
           </Link>
         </div>
         <div className="flex flex-col items-center gap-2 text-center">
-          <span className="flex size-12 items-center justify-center rounded-2xl bg-primary text-primary-foreground">
-            <ShieldCheck className="size-6" aria-hidden="true" />
-          </span>
+          <BrandLogo className="h-14 w-auto" priority />
           <h1 className="font-display text-2xl font-bold tracking-tight text-foreground">
             Admin sign in
           </h1>
@@ -130,7 +129,7 @@ export function AdminLoginForm() {
 
         <p className="text-center text-xs text-muted-foreground">
           Need an account?{" "}
-          <Link href="/login" className="font-medium text-primary hover:underline">
+          <Link href="/login" className="font-medium text-primary-strong hover:underline">
             Student sign in
           </Link>
         </p>

@@ -81,13 +81,13 @@ export function ReportModal({ questionId, isOpen, onClose }: Props) {
           </DialogTitle>
           <DialogDescription className="text-xs">
             {tr("ID:", "আইডি:")}{" "}
-            <span className="font-mono text-primary font-semibold">{questionId}</span>
+            <span className="font-mono text-primary-strong font-semibold">{questionId}</span>
           </DialogDescription>
         </DialogHeader>
 
         {checking ? (
           <div className="flex items-center justify-center py-6 text-xs text-muted-foreground gap-2">
-            <Loader2 className="size-4 animate-spin text-primary" />
+            <Loader2 className="size-4 animate-spin text-primary-strong" />
             <span>{tr("Checking...", "যাচাই করা হচ্ছে...")}</span>
           </div>
         ) : (

@@ -411,7 +411,7 @@ export function AdminPlansView({
       <Card className="border-border/80">
         <CardContent className="space-y-4 p-5">
           <div className="flex items-start gap-3">
-            <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+            <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary-strong">
               <ShieldPlus className="size-4" aria-hidden="true" />
             </span>
             <div>

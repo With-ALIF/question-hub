@@ -3,10 +3,11 @@
 import { useActionState, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ArrowLeft, BookOpenCheck } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
+import { BrandLogo } from "@/components/site/BrandLogo";
 import { LanguageSwitcher } from "@/components/site/LanguageSwitcher";
 import { GoogleSignInButton } from "./GoogleSignInButton";
 import { signUpAction } from "@/lib/auth/actions";
@@ -49,7 +50,7 @@ export function RegisterForm() {
             <div className="flex items-center gap-2.5">
               <Link
                 href="/"
-                className="text-xs text-muted-foreground transition-colors hover:text-primary"
+                className="text-xs text-muted-foreground transition-colors hover:text-primary-strong"
               >
                 {tr("Home page", "হোম পেজ")}
               </Link>
@@ -59,15 +60,10 @@ export function RegisterForm() {
 
           <Link
             href="/"
-            className="mb-8 flex items-center justify-center gap-2"
+            className="mb-8 flex items-center justify-center"
             aria-label={tr("QuestionBank home", "QuestionBank হোম")}
           >
-            <span className="flex size-10 items-center justify-center rounded-xl bg-primary text-primary-foreground">
-              <BookOpenCheck className="size-5" aria-hidden="true" />
-            </span>
-            <span className="font-display text-xl font-bold tracking-tight text-foreground">
-              Question<span className="text-primary">Bank</span>
-            </span>
+            <BrandLogo className="h-12 w-auto" priority />
           </Link>
 
           <Card className="border-border/80 bg-card shadow-sm">
@@ -159,7 +155,7 @@ export function RegisterForm() {
 
               <p className="pt-2 text-center text-sm text-muted-foreground">
                 {tr("Already have an account?", "আগে থেকেই অ্যাকাউন্ট আছে?")}{" "}
-                <Link href="/login" className="font-semibold text-primary hover:underline">
+                <Link href="/login" className="font-semibold text-primary-strong hover:underline">
                   {tr("Log in", "লগইন করুন")}
                 </Link>
               </p>

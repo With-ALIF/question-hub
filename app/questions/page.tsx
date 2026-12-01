@@ -162,7 +162,7 @@ export default async function QuestionsPage({
             <div className="flex flex-col items-center justify-center py-6 sm:py-12">
               <Card className="w-full max-w-md border-border/80 bg-card/80 p-8 text-center sm:p-10 shadow-lg backdrop-blur">
                 <CardContent className="flex flex-col items-center p-0">
-                  <span className="mb-4 flex size-16 items-center justify-center rounded-2xl bg-primary/10 text-primary shadow-inner">
+                  <span className="mb-4 flex size-16 items-center justify-center rounded-2xl bg-primary/10 text-primary-strong shadow-inner">
                     <Lock className="size-8" aria-hidden="true" />
                   </span>
                   <h2 className="font-display text-2xl font-bold tracking-tight text-foreground">
@@ -211,7 +211,7 @@ export default async function QuestionsPage({
           ) : noSubjectAccess ? (
             <Card className="mx-auto mt-4 max-w-lg border-primary/30 bg-primary/5">
               <CardContent className="space-y-3 p-6 text-center">
-                <span className="mx-auto flex size-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                <span className="mx-auto flex size-12 items-center justify-center rounded-xl bg-primary/10 text-primary-strong">
                   <Lock className="size-6" aria-hidden="true" />
                 </span>
                 <h2 className="font-display text-lg font-bold text-foreground">
@@ -249,7 +249,7 @@ export default async function QuestionsPage({
           ) : noDatabaseAccess ? (
             <Card className="mx-auto mt-4 max-w-lg border-primary/30 bg-primary/5">
               <CardContent className="space-y-3 p-6 text-center">
-                <span className="mx-auto flex size-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                <span className="mx-auto flex size-12 items-center justify-center rounded-xl bg-primary/10 text-primary-strong">
                   <Lock className="size-6" aria-hidden="true" />
                 </span>
                 <h2 className="font-display text-lg font-bold text-foreground">

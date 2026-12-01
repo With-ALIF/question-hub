@@ -31,11 +31,11 @@ function StepCard({
 }) {
   return (
     <article className="relative flex min-w-0 flex-col rounded-xl border border-border bg-background p-3.5 sm:p-4">
-      <span className="absolute right-3 top-3 flex size-5 items-center justify-center rounded-full bg-primary/10 text-[10px] font-bold text-primary">
+      <span className="absolute right-3 top-3 flex size-5 items-center justify-center rounded-full bg-primary/10 text-[10px] font-bold text-primary-strong">
         {step}
       </span>
       <div className="flex items-center gap-2 pr-7">
-        <span className="flex size-7 items-center justify-center rounded-lg bg-primary/10 text-primary">
+        <span className="flex size-7 items-center justify-center rounded-lg bg-primary/10 text-primary-strong">
           <Icon className="size-3.5" aria-hidden="true" />
         </span>
         <h3 className="text-xs font-bold text-foreground sm:text-sm">{title}</h3>
@@ -60,7 +60,7 @@ export function PaperCreationGuide() {
     >
       <summary className="flex cursor-pointer list-none flex-col gap-3 p-4 [&::-webkit-details-marker]:hidden sm:p-5 md:flex-row md:items-start md:justify-between">
         <div className="min-w-0 max-w-2xl">
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-primary/15 bg-primary/10 px-2.5 py-1 text-[11px] font-semibold text-primary">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-primary/15 bg-primary/10 px-2.5 py-1 text-[11px] font-semibold text-primary-strong">
             <Sparkles className="size-3" aria-hidden="true" />
             {tr("3 easy steps to build a paper", "প্রশ্ন তৈরির সহজ ৩ ধাপ")}
           </span>
@@ -110,7 +110,7 @@ export function PaperCreationGuide() {
                 ))}
               </div>
               <div className="flex items-center justify-between rounded-md border border-primary/15 bg-primary/5 px-2 py-1.5">
-                <span className="text-[9px] font-semibold text-primary">
+                <span className="text-[9px] font-semibold text-primary-strong">
                   {tr("48 questions found", "৪৮টি প্রশ্ন পাওয়া গেছে")}
                 </span>
                 <span className="size-1.5 rounded-full bg-emerald-500" />
@@ -206,11 +206,11 @@ export function PaperCreationGuide() {
 
         <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-border/70 pt-3 text-[10px] font-medium text-muted-foreground sm:text-[11px]">
           <span className="inline-flex items-center gap-1.5">
-            <Timer className="size-3.5 text-primary" aria-hidden="true" />
+            <Timer className="size-3.5 text-primary-strong" aria-hidden="true" />
             {tr("Ready in 3 minutes", "৩ মিনিটে প্রশ্ন তৈরি")}
           </span>
           <span className="inline-flex items-center gap-1.5">
-            <LayoutGrid className="size-3.5 text-primary" aria-hidden="true" />
+            <LayoutGrid className="size-3.5 text-primary-strong" aria-hidden="true" />
             {tr("Standard A4 layout", "স্ট্যান্ডার্ড A4 লেআউট")}
           </span>
           <span className="inline-flex items-center gap-1.5">

@@ -70,7 +70,7 @@ export default async function ExamPaperPage({
         <main className="flex-1 flex items-center justify-center px-4 py-8 sm:px-6 sm:py-12">
           <Card className="w-full max-w-md border-border/80 bg-card/80 p-8 text-center sm:p-10 shadow-lg backdrop-blur">
             <CardContent className="flex flex-col items-center p-0">
-              <span className="mb-4 flex size-16 items-center justify-center rounded-2xl bg-primary/10 text-primary shadow-inner">
+              <span className="mb-4 flex size-16 items-center justify-center rounded-2xl bg-primary/10 text-primary-strong shadow-inner">
                 <Lock className="size-8" aria-hidden="true" />
               </span>
               <h2 className="font-display text-2xl font-bold tracking-tight text-foreground">
@@ -92,7 +92,7 @@ export default async function ExamPaperPage({
                 {tr("Don't have an account?", "অ্যাকাউন্ট নেই?")}{" "}
                 <Link
                   href="/register"
-                  className="font-medium text-primary underline underline-offset-4 hover:text-primary/80"
+                  className="font-medium text-primary-strong underline underline-offset-4 hover:text-primary-strong/80"
                 >
                   {tr("Register here", "রেজিস্টার করুন")}
                 </Link>
@@ -200,7 +200,7 @@ export default async function ExamPaperPage({
           ) : isStudent ? (
             <Card className="mx-auto max-w-lg border-primary/30 bg-primary/5">
               <CardContent className="space-y-3 p-6 text-center">
-                <span className="mx-auto flex size-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                <span className="mx-auto flex size-12 items-center justify-center rounded-xl bg-primary/10 text-primary-strong">
                   <Lock className="size-6" aria-hidden="true" />
                 </span>
                 <h2 className="font-display text-lg font-bold text-foreground">
@@ -229,7 +229,7 @@ export default async function ExamPaperPage({
           ) : noDatabaseAccess ? (
             <Card className="mx-auto max-w-lg border-primary/30 bg-primary/5">
               <CardContent className="space-y-3 p-6 text-center">
-                <span className="mx-auto flex size-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                <span className="mx-auto flex size-12 items-center justify-center rounded-xl bg-primary/10 text-primary-strong">
                   <Lock className="size-6" aria-hidden="true" />
                 </span>
                 <h2 className="font-display text-lg font-bold text-foreground">
@@ -251,7 +251,7 @@ export default async function ExamPaperPage({
           ) : noSubjectAccess ? (
             <Card className="mx-auto max-w-lg border-primary/30 bg-primary/5">
               <CardContent className="space-y-3 p-6 text-center">
-                <span className="mx-auto flex size-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                <span className="mx-auto flex size-12 items-center justify-center rounded-xl bg-primary/10 text-primary-strong">
                   <Lock className="size-6" aria-hidden="true" />
                 </span>
                 <h2 className="font-display text-lg font-bold text-foreground">

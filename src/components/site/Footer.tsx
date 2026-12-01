@@ -2,9 +2,10 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { BookOpenCheck, Mail } from "lucide-react";
+import { Mail } from "lucide-react";
 import type { User as SupabaseUser } from "@supabase/supabase-js";
 
+import { BrandLogo } from "@/components/site/BrandLogo";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { useI18n } from "@/lib/i18n/client";
@@ -87,15 +88,10 @@ export function Footer({
             <div className="sm:col-span-2 lg:col-span-4">
               <Link
                 href="/"
-                className="flex items-center gap-2"
+                className="inline-flex items-center"
                 aria-label={tr("QuestionBank home", "QuestionBank হোম")}
               >
-                <span className="flex size-10 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-sm">
-                  <BookOpenCheck className="size-5" aria-hidden="true" />
-                </span>
-                <span className="font-display text-xl font-bold tracking-tight text-foreground">
-                  Question<span className="text-primary">Bank</span>
-                </span>
+                <BrandLogo className="h-12 w-auto" />
               </Link>
               <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
                 {tr(
@@ -105,7 +101,7 @@ export function Footer({
               </p>
               <a
                 href="mailto:qbank273@gmail.com"
-                className="mt-5 inline-flex items-center gap-2 rounded-lg border border-border/70 bg-background/60 px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary"
+                className="mt-5 inline-flex items-center gap-2 rounded-lg border border-border/70 bg-background/60 px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary-strong"
               >
                 <Mail className="size-4" aria-hidden="true" />
                 qbank273@gmail.com
@@ -121,7 +117,7 @@ export function Footer({
                   <li key={subject.slug}>
                     <Link
                       href={`/questions?subject=${subject.slug}`}
-                      className="text-muted-foreground transition-colors hover:text-primary"
+                      className="text-muted-foreground transition-colors hover:text-primary-strong"
                     >
                       {subject.name}
                     </Link>
@@ -130,7 +126,7 @@ export function Footer({
                 <li>
                   <Link
                     href="/subjects"
-                    className="inline-flex items-center gap-1 font-medium text-primary hover:underline"
+                    className="inline-flex items-center gap-1 font-medium text-primary-strong hover:underline"
                   >
                     {tr("All subjects", "সব বিষয়")}
                     <span aria-hidden="true">→</span>
@@ -148,7 +144,7 @@ export function Footer({
                   <li key={link.href}>
                     <Link
                       href={link.href}
-                      className="text-muted-foreground transition-colors hover:text-primary"
+                      className="text-muted-foreground transition-colors hover:text-primary-strong"
                     >
                       {link.label}
                     </Link>
@@ -166,7 +162,7 @@ export function Footer({
                   <li key={link.href}>
                     <Link
                       href={link.href}
-                      className="text-muted-foreground transition-colors hover:text-primary"
+                      className="text-muted-foreground transition-colors hover:text-primary-strong"
                     >
                       {link.label}
                     </Link>
@@ -207,15 +203,10 @@ export function Footer({
         <div className="md:col-span-2">
           <Link
             href="/"
-            className="flex items-center gap-2"
+            className="inline-flex items-center"
             aria-label={tr("QuestionBank home", "QuestionBank হোম")}
           >
-            <span className="flex size-9 items-center justify-center rounded-xl bg-primary text-primary-foreground">
-              <BookOpenCheck className="size-5" aria-hidden="true" />
-            </span>
-            <span className="font-display text-lg font-bold tracking-tight text-foreground">
-              Question<span className="text-primary">Bank</span>
-            </span>
+            <BrandLogo className="h-11 w-auto" />
           </Link>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
             {tr(
@@ -232,7 +223,7 @@ export function Footer({
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="text-muted-foreground transition-colors hover:text-primary"
+                  className="text-muted-foreground transition-colors hover:text-primary-strong"
                 >
                   {link.label}
                 </Link>

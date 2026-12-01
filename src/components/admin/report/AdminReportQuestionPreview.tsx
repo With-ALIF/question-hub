@@ -62,7 +62,7 @@ export function AdminReportQuestionPreview({ questionId, initialQuestion }: Prop
         <div className="rounded-xl border border-border/60 bg-muted/20 p-2 sm:p-3">
           {loading && (
             <div className="flex items-center justify-center py-6 gap-2 text-xs text-muted-foreground">
-              <Loader2 className="size-4 animate-spin text-primary" />
+              <Loader2 className="size-4 animate-spin text-primary-strong" />
               <span>প্রশ্ন কার্ড লোড হচ্ছে...</span>
             </div>
           )}

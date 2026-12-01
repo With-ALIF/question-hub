@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import type { User as SupabaseUser } from "@supabase/supabase-js";
 
+import { BrandLogo } from "@/components/site/BrandLogo";
 import { LanguageSwitcher } from "@/components/site/LanguageSwitcher";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -180,15 +181,10 @@ export function Navbar({
         >
           <Link
             href="/"
-            className="flex items-center gap-2"
+            className="flex shrink-0 items-center"
             aria-label={tr("QuestionBank home", "QuestionBank হোম")}
           >
-            <span className="flex size-8 sm:size-9 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-sm">
-              <BookOpenCheck className="size-4 sm:size-5" aria-hidden="true" />
-            </span>
-            <span className="font-display text-base sm:text-lg font-bold tracking-tight text-foreground">
-              Question<span className="text-primary">Bank</span>
-            </span>
+            <BrandLogo className="h-8 w-auto sm:h-10" priority />
           </Link>
 
           <div className="hidden items-center gap-0.5 md:flex xl:gap-1">
@@ -202,7 +198,7 @@ export function Navbar({
                   href={link.href}
                   className={cn(
                     "flex items-center gap-1.5 whitespace-nowrap rounded-lg px-2 py-2 text-[13px] font-medium transition-colors hover:bg-secondary hover:text-foreground xl:px-3 xl:text-sm",
-                    active ? "bg-secondary text-primary font-semibold" : "text-muted-foreground",
+                    active ? "bg-secondary text-primary-strong font-semibold" : "text-muted-foreground",
                   )}
                 >
                   {Icon && <Icon className="size-4" aria-hidden="true" />}
@@ -292,7 +288,7 @@ export function Navbar({
                       className={cn(
                         "flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium transition-colors",
                         active
-                          ? "bg-primary/10 text-primary"
+                          ? "bg-primary/10 text-primary-strong"
                           : "text-foreground hover:bg-secondary",
                       )}
                     >

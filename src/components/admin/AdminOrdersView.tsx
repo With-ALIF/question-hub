@@ -178,7 +178,7 @@ export function AdminOrdersView({ initialOrders }: { initialOrders: AdminOrder[]
       <div className="flex flex-col gap-4 border-b border-border pb-4 sm:flex-row sm:items-center sm:justify-between">
         <div className="space-y-1">
           <div className="flex items-center gap-2">
-            <span className="flex size-8 items-center justify-center rounded-lg bg-primary/10 text-primary">
+            <span className="flex size-8 items-center justify-center rounded-lg bg-primary/10 text-primary-strong">
               <Wallet className="size-4" aria-hidden="true" />
             </span>
             <h1 className="font-display text-xl font-bold text-foreground">
@@ -477,7 +477,7 @@ export function AdminOrdersView({ initialOrders }: { initialOrders: AdminOrder[]
               <div className="rounded-xl border border-border bg-card p-3.5">
                 <div className="flex items-center justify-between border-b border-border/60 pb-2.5">
                   <span className="text-xs text-muted-foreground">অর্ডার কোড</span>
-                  <span className="font-mono text-sm font-bold text-primary">
+                  <span className="font-mono text-sm font-bold text-primary-strong">
                     {approvingOrder.order_code}
                   </span>
                 </div>

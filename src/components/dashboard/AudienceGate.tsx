@@ -103,7 +103,7 @@ export function AudienceGate() {
               disabled={isPending}
               className="h-auto w-full flex-col items-start justify-start gap-2 whitespace-normal rounded-xl border-border/70 bg-card/60 p-4 text-left transition-colors hover:border-primary/50 hover:bg-primary/5 disabled:opacity-60"
             >
-              <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+              <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary-strong">
                 <option.icon className="size-4" aria-hidden="true" />
               </span>
               <span className="font-display text-sm font-bold text-foreground">

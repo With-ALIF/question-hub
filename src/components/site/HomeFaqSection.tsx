@@ -114,7 +114,7 @@ export function HomeFaqSection() {
     >
       {/* Title & Badge */}
       <div className="text-center max-w-2xl mx-auto mb-12 space-y-3">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-semibold border border-primary/20 shadow-2xs">
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/10 text-primary-strong text-xs font-semibold border border-primary/20 shadow-2xs">
           <HelpCircle className="size-3.5" />
           <span>সচরাচর জিজ্ঞাসা (FAQ)</span>
         </div>
@@ -123,7 +123,7 @@ export function HomeFaqSection() {
           className="font-display text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-foreground flex items-center justify-center gap-2"
         >
           <span>কোন</span>
-          <span className="text-primary relative inline-block underline decoration-primary/40 underline-offset-8">
+          <span className="text-primary-strong relative inline-block underline decoration-primary/40 underline-offset-8">
             জিজ্ঞাসা?
           </span>
         </h2>
@@ -150,7 +150,7 @@ export function HomeFaqSection() {
             >
               <AccordionTrigger hideChevron className="py-4 text-left font-medium text-foreground hover:no-underline text-xs sm:text-sm leading-snug [&[data-state=open]>span>svg]:rotate-45">
                 <span className="flex-1 pr-2">{item.question}</span>
-                <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary transition-all duration-200">
+                <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary-strong transition-all duration-200">
                   <Plus className="size-4 transition-transform duration-200" />
                 </span>
               </AccordionTrigger>
@@ -171,7 +171,7 @@ export function HomeFaqSection() {
             >
               <AccordionTrigger hideChevron className="py-4 text-left font-medium text-foreground hover:no-underline text-xs sm:text-sm leading-snug [&[data-state=open]>span>svg]:rotate-45">
                 <span className="flex-1 pr-2">{item.question}</span>
-                <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary transition-all duration-200">
+                <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary-strong transition-all duration-200">
                   <Plus className="size-4 transition-transform duration-200" />
                 </span>
               </AccordionTrigger>

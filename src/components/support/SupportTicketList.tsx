@@ -58,7 +58,7 @@ export function SupportTicketList({ tickets }: { tickets: TicketRow[] }) {
                 <Badge variant="outline" className={`text-[11px] ${STATUS_META[ticket.status].className}`}>
                   {lang === "bn" ? status.bn : status.en}
                 </Badge>
-                <span className="font-mono text-[11px] font-semibold text-primary">
+                <span className="font-mono text-[11px] font-semibold text-primary-strong">
                   {ticket.ticket_code}
                 </span>
                 <span className="text-xs font-semibold text-foreground">

@@ -45,7 +45,7 @@ export function AdminReportEditModal({ questionId, onClose, onUpdated }: Props) 
     return (
       <Dialog open={true} onOpenChange={(open) => !open && onClose()}>
         <DialogContent className="sm:max-w-md text-center py-10">
-          <Loader2 className="size-6 animate-spin mx-auto text-primary mb-2" />
+          <Loader2 className="size-6 animate-spin mx-auto text-primary-strong mb-2" />
           <p className="text-xs text-muted-foreground">প্রশ্ন লোড হচ্ছে ({questionId})...</p>
         </DialogContent>
       </Dialog>

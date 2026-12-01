@@ -373,13 +373,13 @@ export function ExamPaperPdfModal({
         <DialogContent className="max-w-2xl max-h-[90vh] overflow-y-auto p-0 rounded-2xl border-border bg-card shadow-2xl">
           <div className="sticky top-0 z-10 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-border bg-card/95 backdrop-blur-sm p-4 sm:p-5">
             <div className="flex items-center gap-3">
-              <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+              <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary-strong">
                 <FileText className="size-5" />
               </span>
               <div>
                 <h3 className="flex items-center gap-2 text-base sm:text-lg font-bold text-foreground">
                   <span>{tr("Build exam paper", "পরীক্ষাপত্র তৈরি")}</span>
-                  <span className="rounded-full bg-primary/20 px-2 py-0.5 text-[10px] font-bold text-primary">PDF</span>
+                  <span className="rounded-full bg-primary/20 px-2 py-0.5 text-[10px] font-bold text-primary-strong">PDF</span>
                 </h3>
                 <p className="text-xs text-muted-foreground">
                   {tr("A complete exam paper will be created with the", "নির্বাচিত")}{" "}
@@ -398,7 +398,7 @@ export function ExamPaperPdfModal({
                 onClick={handleSaveQuestionsToSaved}
                 className="h-8 gap-1 text-xs cursor-pointer"
               >
-                <Bookmark className="size-3.5 text-primary" />
+                <Bookmark className="size-3.5 text-primary-strong" />
                 <span>{tr("Save questions", "প্রশ্ন সেভ করুন")}</span>
               </Button>
               {onOpenSaved && (
@@ -425,7 +425,7 @@ export function ExamPaperPdfModal({
           <div className="p-4 sm:p-5 space-y-6">
             <section className="rounded-xl border border-border/70 p-4 space-y-4 bg-muted/10">
               <div className="flex items-center gap-2 text-sm font-bold text-foreground">
-                <Type className="size-4 text-primary" />
+                <Type className="size-4 text-primary-strong" />
                 <div>
                   <h4 className="leading-none">{tr("Exam information", "পরীক্ষার তথ্য")}</h4>
                   <p className="text-[11px] font-normal text-muted-foreground mt-0.5">
@@ -533,7 +533,7 @@ export function ExamPaperPdfModal({
 
             <section className="rounded-xl border border-border/70 p-4 space-y-4 bg-muted/10">
               <div className="flex items-center gap-2 text-sm font-bold text-foreground">
-                <CheckSquare className="size-4 text-primary" />
+                <CheckSquare className="size-4 text-primary-strong" />
                 <div>
                   <h4 className="leading-none">{tr("Questions & answers", "প্রশ্ন ও উত্তর")}</h4>
                   <p className="text-[11px] font-normal text-muted-foreground mt-0.5">
@@ -559,7 +559,7 @@ export function ExamPaperPdfModal({
                   id="pdfSets"
                   checked={hasFourSets}
                   onChange={(e) => setHasFourSets(e.target.checked)}
-                  className="size-4 rounded border-gray-300 text-primary focus:ring-primary cursor-pointer"
+                  className="size-4 rounded border-gray-300 text-primary-strong focus:ring-primary cursor-pointer"
                 />
               </div>
 
@@ -586,7 +586,7 @@ export function ExamPaperPdfModal({
 
             <section className="rounded-xl border border-border/70 p-4 space-y-4 bg-muted/10">
               <div className="flex items-center gap-2 text-sm font-bold text-foreground">
-                <Sliders className="size-4 text-primary" />
+                <Sliders className="size-4 text-primary-strong" />
                 <div>
                   <h4 className="leading-none">{tr("Layout & sizing", "লেআউট ও সাইজ")}</h4>
                   <p className="text-[11px] font-normal text-muted-foreground mt-0.5">
@@ -599,7 +599,7 @@ export function ExamPaperPdfModal({
                 <div className="space-y-1.5">
                   <div className="flex justify-between text-xs font-semibold">
                     <span>{tr("Question size", "প্রশ্ন সাইজ")}</span>
-                    <span className="font-mono text-primary">{questionSize}px</span>
+                    <span className="font-mono text-primary-strong">{questionSize}px</span>
                   </div>
                   <input
                     type="range"
@@ -619,7 +619,7 @@ export function ExamPaperPdfModal({
                 <div className="space-y-1.5">
                   <div className="flex justify-between text-xs font-semibold">
                     <span>{tr("Header size", "হেডার সাইজ")}</span>
-                    <span className="font-mono text-primary">{headerSize}px</span>
+                    <span className="font-mono text-primary-strong">{headerSize}px</span>
                   </div>
                   <input
                     type="range"
@@ -640,7 +640,7 @@ export function ExamPaperPdfModal({
 
             <section className="rounded-xl border border-border/70 p-4 space-y-4 bg-muted/10">
               <div className="flex items-center gap-2 text-sm font-bold text-foreground">
-                <Sparkles className="size-4 text-primary" />
+                <Sparkles className="size-4 text-primary-strong" />
                 <div>
                   <h4 className="leading-none">{tr("Watermark", "ওয়াটারমার্ক")}</h4>
                   <p className="text-[11px] font-normal text-muted-foreground mt-0.5">
@@ -669,7 +669,7 @@ export function ExamPaperPdfModal({
               <div className="space-y-1.5">
                 <div className="flex justify-between text-xs font-semibold">
                   <span>{tr("Transparency", "ট্রান্সপারেন্সি (স্বচ্ছতা)")}</span>
-                  <span className="font-mono text-primary">{watermarkOpacity}%</span>
+                  <span className="font-mono text-primary-strong">{watermarkOpacity}%</span>
                 </div>
                 <input
                   type="range"
@@ -709,7 +709,7 @@ export function ExamPaperPdfModal({
                     onClick={() => fileInputRef.current?.click()}
                     className="h-8 gap-1.5 text-xs cursor-pointer"
                   >
-                    <Upload className="size-3.5 text-primary" />
+                    <Upload className="size-3.5 text-primary-strong" />
                     <span>{tr("Choose image", "ছবি বাছুন")}</span>
                   </Button>
                   <span className="text-xs text-muted-foreground truncate max-w-xs">{watermarkImgName}</span>
@@ -751,7 +751,7 @@ export function ExamPaperPdfModal({
               disabled={isDownloading}
               className="h-9 gap-1.5 text-xs cursor-pointer font-medium"
             >
-              <Eye className="size-3.5 text-primary" />
+              <Eye className="size-3.5 text-primary-strong" />
               <span>{tr("Preview", "প্রিভিউ")}</span>
             </Button>
             <Button
@@ -762,7 +762,7 @@ export function ExamPaperPdfModal({
               onClick={handleDirectPrint}
               className="h-9 gap-1.5 text-xs cursor-pointer font-medium border-border hover:bg-muted"
             >
-              <Printer className="size-3.5 text-primary" />
+              <Printer className="size-3.5 text-primary-strong" />
               <span>{tr("Direct print", "সরাসরি প্রিন্ট")}</span>
             </Button>
             <Button
@@ -803,7 +803,7 @@ export function ExamPaperPdfModal({
           <DialogContent className="max-w-4xl max-h-[92vh] flex flex-col p-0 rounded-2xl overflow-hidden bg-card border-border">
             <div className="flex items-center justify-between border-b border-border p-3.5 bg-muted/20">
               <div className="flex items-center gap-2">
-                <Eye className="size-4 text-primary" />
+                <Eye className="size-4 text-primary-strong" />
                 <span className="text-sm font-bold text-foreground">
                   {tr("Exam paper live preview", "পরীক্ষাপত্র লাইভ প্রিভিউ")}
                 </span>
@@ -816,7 +816,7 @@ export function ExamPaperPdfModal({
                   onClick={handleDirectPrint}
                   className="h-8 gap-1.5 text-xs font-medium cursor-pointer border-border hover:bg-muted disabled:opacity-60"
                 >
-                  <Printer className="size-3.5 text-primary" />
+                  <Printer className="size-3.5 text-primary-strong" />
                   <span>{tr("Print", "প্রিন্ট")}</span>
                 </Button>
                 <Button
@@ -867,13 +867,13 @@ export function ExamPaperPdfModal({
             {/* Header Icon with glowing effect */}
             <div className="relative mx-auto flex size-16 items-center justify-center">
               <div className="absolute inset-0 rounded-2xl bg-primary/20 blur-xl animate-pulse" />
-              <div className="relative flex size-16 items-center justify-center rounded-2xl bg-gradient-to-tr from-primary/10 via-primary/20 to-primary/5 border border-primary/30 shadow-lg text-primary">
+              <div className="relative flex size-16 items-center justify-center rounded-2xl bg-gradient-to-tr from-primary/10 via-primary/20 to-primary/5 border border-primary/30 shadow-lg text-primary-strong">
                 {progressStatus.percent === 100 ? (
                   <CheckCircle2 className="size-8 text-emerald-500 animate-in zoom-in-75 duration-300" />
                 ) : generationMode === "print" ? (
-                  <Printer className="size-8 text-primary animate-pulse" />
+                  <Printer className="size-8 text-primary-strong animate-pulse" />
                 ) : (
-                  <FileText className="size-8 text-primary animate-pulse" />
+                  <FileText className="size-8 text-primary-strong animate-pulse" />
                 )}
               </div>
             </div>
@@ -886,7 +886,7 @@ export function ExamPaperPdfModal({
                   : (generationMode === "print" ? tr("Preparing print...", "প্রিন্ট প্রস্তুত করা হচ্ছে...") : tr("Generating PDF...", "PDF প্রস্তুত করা হচ্ছে..."))}
               </h4>
               <div className="flex items-center justify-center gap-2 text-xs font-medium text-muted-foreground">
-                <span className="inline-flex items-center gap-1 text-primary bg-primary/10 px-2.5 py-0.5 rounded-full font-semibold">
+                <span className="inline-flex items-center gap-1 text-primary-strong bg-primary/10 px-2.5 py-0.5 rounded-full font-semibold">
                   <Clock className="size-3" />
                   <span>{tr(`Time: ${num(elapsedSeconds.toFixed(1))}s`, `সময়: ${num(elapsedSeconds.toFixed(1))} সেকেন্ড`)}</span>
                 </span>
@@ -899,7 +899,7 @@ export function ExamPaperPdfModal({
                 <span className="text-muted-foreground truncate max-w-[270px]">
                   {progressStatus.message}
                 </span>
-                <span className="text-primary font-bold text-sm tracking-wide">
+                <span className="text-primary-strong font-bold text-sm tracking-wide">
                   {num(displayPercent)}%
                 </span>
               </div>
@@ -953,14 +953,14 @@ export function ExamPaperPdfModal({
                       isPassed
                         ? "border-emerald-500/30 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 font-semibold"
                         : isActive
-                        ? "border-primary/50 bg-primary/10 text-primary font-bold ring-2 ring-primary/25 shadow-sm"
+                        ? "border-primary/50 bg-primary/10 text-primary-strong font-bold ring-2 ring-primary/25 shadow-sm"
                         : "border-border/40 bg-muted/20 text-muted-foreground/50"
                     }`}
                   >
                     {isPassed ? (
                       <CheckCircle2 className="size-4 text-emerald-500 animate-in zoom-in-75 duration-200" />
                     ) : isActive ? (
-                      <Loader2 className="size-4 animate-spin text-primary" />
+                      <Loader2 className="size-4 animate-spin text-primary-strong" />
                     ) : (
                       <span className="size-2 rounded-full bg-muted-foreground/30 my-1" />
                     )}

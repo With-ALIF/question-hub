@@ -170,7 +170,7 @@ export function AdminQuestionCard({
             <button
               type="button"
               onClick={() => setShowEditModal(true)}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-primary/30 bg-primary/10 px-2.5 py-1 text-xs font-semibold text-primary transition-all hover:bg-primary hover:text-primary-foreground cursor-pointer shadow-2xs"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-primary/30 bg-primary/10 px-2.5 py-1 text-xs font-semibold text-primary-strong transition-all hover:bg-primary hover:text-primary-foreground cursor-pointer shadow-2xs"
               title="প্রশ্ন সম্পাদনা করুন (Edit Question)"
             >
               <Pencil className="size-3.5" aria-hidden="true" />
@@ -294,7 +294,7 @@ export function AdminQuestionCard({
               variant="ghost"
               size="sm"
               onClick={() => setShowExplanation((v) => !v)}
-              className="gap-2 text-xs font-medium text-primary hover:text-primary hover:bg-primary/10"
+              className="gap-2 text-xs font-medium text-primary-strong hover:text-primary-strong hover:bg-primary/10"
             >
               {showExplanation ? <EyeOff className="size-3.5" /> : <Eye className="size-3.5" />}
               <span>{showExplanation ? "ব্যাখ্যা লুকান" : "ব্যাখ্যা ও সমাধান দেখুন"}</span>
@@ -303,7 +303,7 @@ export function AdminQuestionCard({
             {showExplanation && (
               <div className="mt-3 rounded-xl border border-border/80 bg-secondary/30 p-4">
                 <p className="flex items-center gap-1.5 text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-2">
-                  <Sparkles className="size-3.5 text-primary" />
+                  <Sparkles className="size-3.5 text-primary-strong" />
                   <span>ব্যাখ্যা ও বিশ্লেষণ</span>
                 </p>
                 <RichAdminContent
@@ -335,7 +335,7 @@ export function AdminQuestionCard({
           <div className="relative w-full max-w-2xl max-h-[85vh] flex flex-col rounded-2xl border border-border bg-card shadow-2xl">
             <div className="flex items-center justify-between border-b border-border px-5 py-4">
               <div className="flex items-center gap-2">
-                <Code2 className="size-5 text-primary" />
+                <Code2 className="size-5 text-primary-strong" />
                 <h3 className="font-display font-bold text-foreground">
                   Question JSON Data: {currentQuestion.id}
                 </h3>

@@ -19,6 +19,7 @@ import {
   Wallet,
   X,
 } from "lucide-react";
+import { BrandLogo } from "@/components/site/BrandLogo";
 import { adminSignOutAction } from "@/lib/auth/actions";
 import { cn } from "@/lib/utils";
 
@@ -125,20 +126,14 @@ export function AdminSidebar({
       <aside className="sticky top-0 hidden h-screen w-64 shrink-0 border-r border-border bg-card lg:block">
         <div className="flex h-full flex-col">
           {/* Brand header */}
-          <div className="flex items-center gap-3 px-5 py-5 border-b border-border">
-            <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-sm">
-              <ShieldCheck className="size-5" aria-hidden="true" />
-            </span>
-            <div className="min-w-0">
-              <div className="flex items-center gap-1.5">
-                <span className="font-display text-base font-bold text-foreground">
-                  Admin Portal
-                </span>
-              </div>
-              <p className="truncate text-xs text-muted-foreground">
-                QuestionBank Management
-              </p>
-            </div>
+          <div className="border-b border-border px-5 py-4">
+            <BrandLogo className="h-10 w-auto" priority />
+            <p className="mt-2 font-display text-xs font-bold text-foreground">
+              Admin Portal
+            </p>
+            <p className="truncate text-[11px] text-muted-foreground">
+              QuestionBank Management
+            </p>
           </div>
 
           {/* Navigation Links */}
@@ -173,7 +168,7 @@ export function AdminSidebar({
                               "rounded-full px-2 py-0.5 text-[10px] font-semibold",
                               active
                                 ? "bg-primary-foreground/20 text-primary-foreground"
-                                : "bg-secondary text-muted-foreground group-hover:bg-primary/10 group-hover:text-primary"
+                                : "bg-secondary text-muted-foreground group-hover:bg-primary/10 group-hover:text-primary-strong"
                             )}
                           >
                             {totalQuestions.toLocaleString()}
@@ -230,15 +225,14 @@ export function AdminSidebar({
       {/* Mobile Top Header with hamburger menu */}
       <div className="sticky top-0 z-50 flex h-12 w-full shrink-0 items-center justify-between border-b border-border bg-card/95 px-4 backdrop-blur lg:hidden">
         <div className="flex items-center gap-2.5">
-          <span className="flex size-7 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-            <ShieldCheck className="size-4" aria-hidden="true" />
-          </span>
+          <BrandLogo className="h-6 w-auto" priority />
+          <span className="h-3.5 w-px bg-border" aria-hidden="true" />
           <span className="font-display text-sm font-bold text-foreground">
             Admin Portal
           </span>
         </div>
         <div className="flex items-center gap-2">
-          <span className="rounded bg-primary/10 px-2 py-0.5 text-[10px] font-semibold text-primary uppercase">
+          <span className="rounded bg-primary/10 px-2 py-0.5 text-[10px] font-semibold text-primary-strong uppercase">
             {role.replace("_", " ")}
           </span>
           <button

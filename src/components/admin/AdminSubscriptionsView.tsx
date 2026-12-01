@@ -228,7 +228,7 @@ export function AdminSubscriptionsView({
         <div className="rounded-xl border border-border bg-card p-4 shadow-2xs">
           <div className="flex items-center justify-between text-muted-foreground">
             <span className="text-xs font-medium">মোট পেইড রেকর্ড</span>
-            <ShieldCheck className="size-4 text-primary" />
+            <ShieldCheck className="size-4 text-primary-strong" />
           </div>
           <p className="mt-2 text-2xl font-bold text-foreground">{counts.all}</p>
           <span className="text-[11px] text-muted-foreground">মোট পেইড সাবস্ক্রিপশন</span>

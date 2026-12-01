@@ -195,7 +195,7 @@ export function AdminTicketCard({
               লক
             </Badge>
           ) : null}
-          <span className="font-mono text-[11px] font-semibold text-primary">{ticket.ticket_code}</span>
+          <span className="font-mono text-[11px] font-semibold text-primary-strong">{ticket.ticket_code}</span>
           <span className="text-xs font-semibold text-foreground">{category.bn}</span>
           <span className="ml-auto text-[11px] text-muted-foreground">
             {formatDateTime(ticket.created_at)}

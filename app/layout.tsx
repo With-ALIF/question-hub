@@ -24,10 +24,12 @@ export async function generateMetadata(): Promise<Metadata> {
     authors: [{ name: "QuestionBank" }],
     icons: {
       icon: [
+        { url: "/icon.png", type: "image/png", sizes: "512x512" },
         { url: "/icon.svg", type: "image/svg+xml" },
         { url: "/favicon.ico", sizes: "any" },
       ],
       shortcut: "/favicon.ico",
+      apple: { url: "/apple-icon.png", type: "image/png", sizes: "180x180" },
     },
     openGraph: {
       title,
@@ -44,6 +46,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
+  themeColor: "#53c17e",
 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {

@@ -107,7 +107,7 @@ export function AdminSupportView({ initialTickets }: { initialTickets: AdminTick
       <div className="flex flex-col gap-4 border-b border-border pb-4 sm:flex-row sm:items-center sm:justify-between">
         <div className="space-y-1">
           <div className="flex items-center gap-2">
-            <span className="flex size-8 items-center justify-center rounded-lg bg-primary/10 text-primary">
+            <span className="flex size-8 items-center justify-center rounded-lg bg-primary/10 text-primary-strong">
               <LifeBuoy className="size-4" aria-hidden="true" />
             </span>
             <h1 className="font-display text-xl font-bold text-foreground">সাপোর্ট টিকিট</h1>

@@ -77,7 +77,7 @@ export function SubjectCard({ subject }: { subject: Subject }) {
       <CardFooter className="pt-0">
         <Link
           href={`/questions?subject=${subject.slug}`}
-          className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary transition-colors hover:text-primary/80"
+          className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary-strong transition-colors hover:text-primary-strong/80"
         >
           {tr("View questions", "প্রশ্নসমূহ দেখুন")}
           <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">→</span>

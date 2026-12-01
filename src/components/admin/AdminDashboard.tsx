@@ -70,7 +70,7 @@ export function AdminDashboard({
           <Card className="border-primary/20 bg-primary/5 shadow-xs overflow-hidden relative">
             <CardContent className="p-5 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="space-y-1.5 min-w-0">
-                <Badge variant="outline" className="bg-primary/10 text-primary border-primary/30 mb-1">
+                <Badge variant="outline" className="bg-primary/10 text-primary-strong border-primary/30 mb-1">
                   Database Active
                 </Badge>
                 <h3 className="font-display text-lg sm:text-xl font-bold text-foreground break-words">
@@ -141,7 +141,7 @@ export function AdminDashboard({
                     <Card className="h-full border-border/80 bg-card transition-all group-hover:border-primary/50 group-hover:shadow-md cursor-pointer">
                       <CardContent className="p-4 flex flex-col justify-between h-full space-y-3">
                         <div className="flex items-start justify-between gap-1">
-                          <p className="text-sm font-bold text-foreground group-hover:text-primary transition-colors">
+                          <p className="text-sm font-bold text-foreground group-hover:text-primary-strong transition-colors">
                             {subject.name}
                           </p>
                           <span className="rounded-full bg-emerald-500/10 px-1.5 py-0.5 text-[10px] font-medium text-emerald-600 dark:text-emerald-400 shrink-0">
@@ -149,7 +149,7 @@ export function AdminDashboard({
                           </span>
                         </div>
                         <div>
-                          <p className="font-display text-2xl font-bold text-primary">
+                          <p className="font-display text-2xl font-bold text-primary-strong">
                             {subject.questionCount.toLocaleString()}
                           </p>
                           <p className="mt-1 text-[11px] leading-relaxed text-muted-foreground">

@@ -3,10 +3,11 @@
 import { useActionState, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { ArrowLeft, BookOpenCheck, Eye, EyeOff } from "lucide-react";
+import { ArrowLeft, Eye, EyeOff } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
+import { BrandLogo } from "@/components/site/BrandLogo";
 import { LanguageSwitcher } from "@/components/site/LanguageSwitcher";
 import { GoogleSignInButton } from "./GoogleSignInButton";
 import { signInAction } from "@/lib/auth/actions";
@@ -68,15 +69,10 @@ export function LoginForm() {
 
           <Link
             href="/"
-            className="mb-8 flex items-center justify-center gap-2"
+            className="mb-8 flex items-center justify-center"
             aria-label={tr("QuestionBank home", "QuestionBank হোম")}
           >
-            <span className="flex size-10 items-center justify-center rounded-xl bg-primary text-primary-foreground">
-              <BookOpenCheck className="size-5" aria-hidden="true" />
-            </span>
-            <span className="font-display text-xl font-bold tracking-tight text-foreground">
-              Question<span className="text-primary">Bank</span>
-            </span>
+            <BrandLogo className="h-12 w-auto" priority />
           </Link>
 
           <Card className="border-border/80 bg-card shadow-sm">
@@ -162,7 +158,7 @@ export function LoginForm() {
 
               <p className="pt-2 text-center text-sm text-muted-foreground">
                 {tr("New student?", "নতুন শিক্ষার্থী?")}{" "}
-                <Link href="/register" className="font-semibold text-primary hover:underline">
+                <Link href="/register" className="font-semibold text-primary-strong hover:underline">
                   {tr("Create an account", "অ্যাকাউন্ট তৈরি করুন")}
                 </Link>
               </p>

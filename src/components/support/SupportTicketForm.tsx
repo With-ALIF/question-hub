@@ -84,7 +84,7 @@ export function SupportTicketForm() {
     <Card className="border-border/80 bg-card/80 shadow-sm">
       <CardContent className="p-5 sm:p-6">
         <div className="flex items-start gap-3">
-          <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+          <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary-strong">
             <LifeBuoy className="size-5" aria-hidden="true" />
           </span>
           <div>

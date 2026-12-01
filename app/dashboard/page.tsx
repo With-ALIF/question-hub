@@ -271,7 +271,7 @@ export default async function UserDashboard(props: DashboardPageProps) {
                     className="size-full rounded-full object-cover"
                   />
                 ) : null}
-                <AvatarFallback className="bg-primary/10 text-primary rounded-full">
+                <AvatarFallback className="bg-primary/10 text-primary-strong rounded-full">
                   <User className="size-5" aria-hidden="true" />
                 </AvatarFallback>
               </Avatar>
@@ -341,7 +341,7 @@ export default async function UserDashboard(props: DashboardPageProps) {
                   )}
                 </span>
                 <div className="min-w-0">
-                  <p className="text-[11px] font-semibold uppercase tracking-wider text-primary">
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-primary-strong">
                     {tr("Continue", "চালিয়ে যান")}
                   </p>
                   <h2 className="mt-0.5 font-display text-lg font-bold tracking-tight text-foreground sm:text-xl">
@@ -557,7 +557,7 @@ export default async function UserDashboard(props: DashboardPageProps) {
                       <span>{accessStatus.label}</span>
                     </div>
                   </div>
-                  <span className="flex size-8 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                  <span className="flex size-8 items-center justify-center rounded-lg bg-primary/10 text-primary-strong">
                     <Sparkles className="size-4" aria-hidden="true" />
                   </span>
                 </div>
@@ -645,7 +645,7 @@ export default async function UserDashboard(props: DashboardPageProps) {
                 </span>
                 <Link
                   href="/subjects"
-                  className="inline-flex items-center gap-1 text-xs font-medium text-primary hover:underline"
+                  className="inline-flex items-center gap-1 text-xs font-medium text-primary-strong hover:underline"
                 >
                   {tr("Browse all subjects", "সব বিষয় দেখুন")}
                   <ArrowRight className="size-3" aria-hidden="true" />
@@ -672,11 +672,11 @@ export default async function UserDashboard(props: DashboardPageProps) {
                       className="group flex items-center justify-between gap-2 rounded-xl border border-border/70 bg-background/60 p-3 transition-colors hover:border-primary/50 hover:bg-primary/5"
                     >
                       <span className="flex min-w-0 items-center gap-2.5">
-                        <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                        <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary-strong">
                           <Layers className="size-4" aria-hidden="true" />
                         </span>
                         <span className="min-w-0">
-                          <span className="block truncate text-sm font-semibold text-foreground group-hover:text-primary">
+                          <span className="block truncate text-sm font-semibold text-foreground group-hover:text-primary-strong">
                             {subjectName(sub.slug, sub.name)}
                           </span>
                           <span className="block text-[11px] text-muted-foreground">
@@ -685,7 +685,7 @@ export default async function UserDashboard(props: DashboardPageProps) {
                         </span>
                       </span>
                       <ArrowRight
-                        className="size-4 shrink-0 text-muted-foreground/60 transition-transform group-hover:translate-x-0.5 group-hover:text-primary"
+                        className="size-4 shrink-0 text-muted-foreground/60 transition-transform group-hover:translate-x-0.5 group-hover:text-primary-strong"
                         aria-hidden="true"
                       />
                     </Link>
@@ -715,14 +715,14 @@ export default async function UserDashboard(props: DashboardPageProps) {
               >
                 <div>
                   <div className="flex items-center justify-between">
-                    <span className="flex size-10 items-center justify-center rounded-xl sm:size-12 bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+                    <span className="flex size-10 items-center justify-center rounded-xl sm:size-12 bg-primary/10 text-primary-strong transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
                       <BookOpen className="size-5 sm:size-6" aria-hidden="true" />
                     </span>
-                    <Badge variant="outline" className="border-primary/30 text-[10px] font-normal sm:text-[11px] text-primary">
+                    <Badge variant="outline" className="border-primary/30 text-[10px] font-normal sm:text-[11px] text-primary-strong">
                       {tr("Practice", "অনুশীলন")}
                     </Badge>
                   </div>
-                  <h3 className="mt-3 font-display text-sm font-semibold sm:mt-4 sm:text-base text-foreground group-hover:text-primary">
+                  <h3 className="mt-3 font-display text-sm font-semibold sm:mt-4 sm:text-base text-foreground group-hover:text-primary-strong">
                     {tr("Practise questions", "প্রশ্ন অনুশীলন")}
                   </h3>
                   <p className="mt-1 text-[11px] text-muted-foreground leading-relaxed sm:text-xs">
@@ -732,7 +732,7 @@ export default async function UserDashboard(props: DashboardPageProps) {
                     )}
                   </p>
                 </div>
-                <div className="mt-4 flex items-center text-[11px] font-semibold sm:mt-5 sm:text-xs text-primary">
+                <div className="mt-4 flex items-center text-[11px] font-semibold sm:mt-5 sm:text-xs text-primary-strong">
                   <span>{tr("Start practising", "অনুশীলন শুরু করুন")}</span>
                   <ArrowRight className="ml-1.5 size-3.5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                 </div>

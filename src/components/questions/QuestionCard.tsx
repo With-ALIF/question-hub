@@ -191,11 +191,11 @@ export function QuestionCard({
               onClick={handleToggleSave}
               className={cn(
                 "h-7 px-2 text-xs gap-1 transition-colors cursor-pointer",
-                isSaved && "text-primary font-medium bg-primary/10 hover:bg-primary/20",
+                isSaved && "text-primary-strong font-medium bg-primary/10 hover:bg-primary/20",
               )}
               title={isSaved ? tr("Remove from saved list", "সেভ তালিকা থেকে মুছুন") : tr("Save question", "প্রশ্নটি সেভ করুন")}
             >
-              <Bookmark className={cn("size-3.5 transition-transform", isSaved && "fill-primary text-primary scale-110")} />
+              <Bookmark className={cn("size-3.5 transition-transform", isSaved && "fill-primary text-primary-strong scale-110")} />
               <span>{isSaved ? tr("Saved", "সেভ করা") : tr("Save", "সেভ")}</span>
             </Button>
 
@@ -210,11 +210,11 @@ export function QuestionCard({
                 }}
                 className={cn(
                   "h-7 px-2 text-xs gap-1 transition-colors cursor-pointer",
-                  isInExam && "text-primary font-medium bg-primary/10 hover:bg-primary/20",
+                  isInExam && "text-primary-strong font-medium bg-primary/10 hover:bg-primary/20",
                 )}
                 title={isInExam ? tr("Remove from exam paper", "পরীক্ষাপত্র থেকে মুছুন") : tr("Add to exam paper", "পরীক্ষাপত্রে যোগ করুন")}
               >
-                <FileText className={cn("size-3.5 transition-transform", isInExam && "text-primary scale-110 font-bold")} />
+                <FileText className={cn("size-3.5 transition-transform", isInExam && "text-primary-strong scale-110 font-bold")} />
                 <span>{isInExam ? tr("Added", "যোগ করা") : tr("Exam paper", "পরীক্ষাপত্রে")}</span>
               </Button>
             )}

@@ -136,7 +136,7 @@ export function SavedQuestionsView({
       <div className="rounded-2xl border border-border bg-card p-6 shadow-sm sm:p-8">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div className="space-y-1">
-            <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
+            <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-3 py-1 text-xs font-semibold text-primary-strong">
               <BookmarkCheck className="size-3.5" aria-hidden="true" />
               <span>{tr("Revision collection", "রিভিশন সংগ্রহ")}</span>
             </div>
@@ -337,7 +337,7 @@ export function SavedQuestionsView({
       {questions.length === 0 ? (
         <Card className="border-border/80 bg-card p-10 text-center shadow-sm">
           <CardContent className="flex flex-col items-center justify-center p-0">
-            <span className="flex size-16 items-center justify-center rounded-2xl bg-primary/10 text-primary shadow-inner">
+            <span className="flex size-16 items-center justify-center rounded-2xl bg-primary/10 text-primary-strong shadow-inner">
               <Bookmark className="size-8" />
             </span>
             <h2 className="mt-4 font-display text-xl font-bold text-foreground">
@@ -402,7 +402,7 @@ export function SavedQuestionsView({
                   setSubjectFilter("all");
                   setTypeFilter("all");
                 }}
-                className="text-primary hover:underline cursor-pointer"
+                className="text-primary-strong hover:underline cursor-pointer"
               >
                 {tr("Clear filters", "ফিল্টার মুছুন")}
               </button>

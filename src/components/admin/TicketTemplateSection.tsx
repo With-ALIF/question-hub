@@ -51,7 +51,7 @@ export function TicketTemplateSection({
       <CardContent className="p-4 sm:p-5">
         <div className="flex flex-wrap items-center gap-3">
           <div className="flex items-center gap-2">
-            <span className="flex size-8 items-center justify-center rounded-lg bg-primary/10 text-primary">
+            <span className="flex size-8 items-center justify-center rounded-lg bg-primary/10 text-primary-strong">
               <StickyNote className="size-4" aria-hidden="true" />
             </span>
             <div>

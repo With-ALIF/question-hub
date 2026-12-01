@@ -171,7 +171,7 @@ export function AdminHomeSlider({
                     >
                       <div className="flex items-center justify-between gap-3 border-b border-border/70 px-4 py-3">
                         <div className="flex min-w-0 items-center gap-3">
-                          <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-xs font-bold text-primary">
+                          <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-xs font-bold text-primary-strong">
                             {index + 1}
                           </span>
                           <div className="min-w-0">

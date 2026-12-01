@@ -56,7 +56,7 @@ function ImageEditorField({
     <div className="rounded-xl border border-border/80 bg-secondary/15 p-3 space-y-2.5">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-1.5 text-xs font-bold text-foreground">
-          <ImageIcon className="size-3.5 text-primary" />
+          <ImageIcon className="size-3.5 text-primary-strong" />
           <span>{label}</span>
           {imageUrl ? (
             <Badge variant="secondary" className="text-[10px] h-4 px-1.5 font-normal text-emerald-600 dark:text-emerald-400 bg-emerald-500/10">
@@ -69,7 +69,7 @@ function ImageEditorField({
         <button
           type="button"
           onClick={onToggleOpen}
-          className="text-xs text-primary hover:underline cursor-pointer"
+          className="text-xs text-primary-strong hover:underline cursor-pointer"
         >
           {isOpen ? "লুকান" : imageUrl ? "ইমেজ ও URL দেখুন" : "+ ইমেজ যুক্ত করুন"}
         </button>
@@ -350,7 +350,7 @@ export function AdminQuestionEditModal({
               <button
                 type="button"
                 onClick={() => setPreviewQuestion((v) => !v)}
-                className="inline-flex items-center gap-1 text-xs text-primary hover:underline cursor-pointer"
+                className="inline-flex items-center gap-1 text-xs text-primary-strong hover:underline cursor-pointer"
               >
                 {previewQuestion ? <EyeOff className="size-3.5" /> : <Eye className="size-3.5" />}
                 <span>{previewQuestion ? "প্রিভিউ লুকান" : "লাইভ প্রিভিউ দেখুন"}</span>
@@ -377,9 +377,9 @@ export function AdminQuestionEditModal({
 
             {previewQuestion && (
               <div className="rounded-xl border border-primary/20 bg-primary/5 p-3 space-y-2">
-                <div className="flex items-center justify-between text-[11px] font-bold text-primary">
+                <div className="flex items-center justify-between text-[11px] font-bold text-primary-strong">
                   <span className="flex items-center gap-1.5">
-                    <Sparkles className="size-3.5 text-primary" />
+                    <Sparkles className="size-3.5 text-primary-strong" />
                     লাইভ প্রিভিউ (KaTeX ও ডিগ্রি অটো-ডিটেক্ট)
                   </span>
                   <span className="text-[10px] text-muted-foreground font-normal">
@@ -420,7 +420,7 @@ export function AdminQuestionEditModal({
                   name="question_type"
                   checked={isMcq}
                   onChange={() => setIsMcq(true)}
-                  className="size-4 text-primary"
+                  className="size-4 text-primary-strong"
                 />
                 <span>MCQ (নৈর্ব্যক্তিক)</span>
               </label>
@@ -431,7 +431,7 @@ export function AdminQuestionEditModal({
                   name="question_type"
                   checked={!isMcq}
                   onChange={() => setIsMcq(false)}
-                  className="size-4 text-primary"
+                  className="size-4 text-primary-strong"
                 />
                 <span>লিখিত (Written)</span>
               </label>
@@ -507,7 +507,7 @@ export function AdminQuestionEditModal({
                         />
                         {opt.t && /[\\^_{}$<>]/.test(opt.t) && (
                           <div className="flex items-center gap-1.5 text-[11px] text-muted-foreground bg-muted/60 rounded px-2 py-0.5 rich-text">
-                            <span className="text-[10px] text-primary font-semibold shrink-0">প্রিভিউ:</span>
+                            <span className="text-[10px] text-primary-strong font-semibold shrink-0">প্রিভিউ:</span>
                             <span dangerouslySetInnerHTML={{ __html: renderMathInContent(opt.t) }} />
                           </div>
                         )}
@@ -553,7 +553,7 @@ export function AdminQuestionEditModal({
               />
               {answer && /[\\^_{}$<>]/.test(answer) && (
                 <div className="rounded-xl border border-primary/20 bg-primary/5 p-2.5 space-y-1">
-                  <div className="text-[10px] font-semibold text-primary">উত্তরের লাইভ প্রিভিউ:</div>
+                  <div className="text-[10px] font-semibold text-primary-strong">উত্তরের লাইভ প্রিভিউ:</div>
                   <div
                     className="text-xs rich-text text-foreground"
                     dangerouslySetInnerHTML={{ __html: renderMathInContent(answer) }}
@@ -572,7 +572,7 @@ export function AdminQuestionEditModal({
               <button
                 type="button"
                 onClick={() => setPreviewExplanation((v) => !v)}
-                className="inline-flex items-center gap-1 text-xs text-primary hover:underline cursor-pointer"
+                className="inline-flex items-center gap-1 text-xs text-primary-strong hover:underline cursor-pointer"
               >
                 {previewExplanation ? <EyeOff className="size-3.5" /> : <Eye className="size-3.5" />}
                 <span>{previewExplanation ? "প্রিভিউ লুকান" : "লাইভ প্রিভিউ দেখুন"}</span>
@@ -599,9 +599,9 @@ export function AdminQuestionEditModal({
 
             {previewExplanation && (
               <div className="rounded-xl border border-primary/20 bg-primary/5 p-3 space-y-2">
-                <div className="flex items-center justify-between text-[11px] font-bold text-primary">
+                <div className="flex items-center justify-between text-[11px] font-bold text-primary-strong">
                   <span className="flex items-center gap-1.5">
-                    <Sparkles className="size-3.5 text-primary" />
+                    <Sparkles className="size-3.5 text-primary-strong" />
                     ব্যাখ্যার লাইভ প্রিভিউ
                   </span>
                   <span className="text-[10px] text-muted-foreground font-normal">

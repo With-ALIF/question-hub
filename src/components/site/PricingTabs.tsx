@@ -82,7 +82,7 @@ export function PricingTabs({
     <Tabs defaultValue={locked?.value ?? defaultAudience} className="mt-8">
       {locked ? (
         <div className="mx-auto flex w-fit items-center gap-2 rounded-full border border-border bg-secondary/60 px-4 py-2.5 text-sm font-semibold text-foreground">
-          <locked.icon className="size-4 text-primary" aria-hidden="true" />
+          <locked.icon className="size-4 text-primary-strong" aria-hidden="true" />
           <span>
             {tr(`${locked.label[0]} plans only`, `${locked.label[1]} প্ল্যানই দেখানো হচ্ছে`)}
           </span>

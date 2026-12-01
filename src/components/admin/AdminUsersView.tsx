@@ -130,7 +130,7 @@ export function AdminUsersView({
         <div className="flex flex-wrap items-center gap-2">
           <Badge
             variant="outline"
-            className="border-primary/30 bg-primary/10 px-3 py-1 text-xs font-semibold text-primary"
+            className="border-primary/30 bg-primary/10 px-3 py-1 text-xs font-semibold text-primary-strong"
           >
             সর্বমোট {counts.all} জন ইউজার
           </Badge>
@@ -142,7 +142,7 @@ export function AdminUsersView({
         <div className="rounded-xl border border-border bg-card p-4 shadow-2xs">
           <div className="flex items-center justify-between text-muted-foreground">
             <span className="text-xs font-medium">মোট ইউজার</span>
-            <Users className="size-4 text-primary" />
+            <Users className="size-4 text-primary-strong" />
           </div>
           <p className="mt-2 text-2xl font-bold text-foreground">{counts.all}</p>
           <span className="text-[11px] text-muted-foreground">সাইন-ইন কৃত একাউন্ট</span>
@@ -258,7 +258,7 @@ export function AdminUsersView({
                         className="rounded-xl object-cover"
                       />
                     ) : null}
-                    <AvatarFallback className="rounded-xl bg-primary/10 text-primary font-bold text-xs uppercase shadow-2xs">
+                    <AvatarFallback className="rounded-xl bg-primary/10 text-primary-strong font-bold text-xs uppercase shadow-2xs">
                       {initials}
                     </AvatarFallback>
                   </Avatar>
@@ -305,7 +305,7 @@ export function AdminUsersView({
                       </span>
 
                       {user.selectedSubjects && user.selectedSubjects.length > 0 && (
-                        <span className="inline-flex items-center gap-1 text-primary">
+                        <span className="inline-flex items-center gap-1 text-primary-strong">
                           <Layers className="size-3" aria-hidden="true" />
                           বিষয়: {user.selectedSubjects.join(", ")}
                         </span>

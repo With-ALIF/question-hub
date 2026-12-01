@@ -389,7 +389,7 @@ export function QuestionFiltersForm({
                 handleFilterChange("no_explanation", e.target.checked ? "true" : "")
               }
               disabled={isPending}
-              className="size-4 rounded border-input text-primary focus:ring-1 focus:ring-ring"
+              className="size-4 rounded border-input text-primary-strong focus:ring-1 focus:ring-ring"
             />
             <span className="text-sm">{tr("No Explanation", "ব্যাখ্যা নেই")}</span>
           </label>
@@ -410,7 +410,7 @@ export function QuestionFiltersForm({
                 handleFilterChange("has_explanation", e.target.checked ? "true" : "")
               }
               disabled={isPending}
-              className="size-4 rounded border-input text-primary focus:ring-1 focus:ring-ring"
+              className="size-4 rounded border-input text-primary-strong focus:ring-1 focus:ring-ring"
             />
             <span className="text-sm">{tr("Has Explanation", "ব্যাখ্যা আছে")}</span>
           </label>
